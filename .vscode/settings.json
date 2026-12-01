@@ -5,6 +5,7 @@
 	// Reasons to update:
 	// - Select bracket and string content with double-click (1.109)
 	// - Bug: Double-clicking words no longer selects word #295027 (fixed in 1.110)
+	// - Improved bracket auto-closing behavior (1.139)
 	//
 	// Reasons not to update:
 	// - Modal editors (1.110)
@@ -25,6 +26,14 @@
 	// - Modern UI (1.129)
 	// - Built-in dictation (1.131)
 	// - Hybrid Markdown editor (1.131)
+	// - Rubber Duck (1.135.0)
+	// - Chat backgrounds (1.136.0)
+	// - VS Code pet (1.137.0)
+	// - Canvases (1.142.0)
+	// - Image generation (1.144.0)
+	// - Blobby jump game (1.145.0)
+	// - Inbox mode (1.146.0)
+
 
 	// ------------------------------------------------------------------------
 	// Updates off:
