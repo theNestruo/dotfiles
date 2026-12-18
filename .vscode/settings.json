@@ -5,7 +5,6 @@
 	// Reasons to update:
 	// - Select bracket and string content with double-click (1.109)
 	// - Bug: Double-clicking words no longer selects word #295027 (fixed in 1.110)
-	// - Improved bracket auto-closing behavior (1.139)
 	//
 	// Reasons not to update:
 	// - Modal editors (1.110)
@@ -33,7 +32,6 @@
 	// - Image generation (1.144.0)
 	// - Blobby jump game (1.145.0)
 	// - Inbox mode (1.146.0)
-
 
 	// ------------------------------------------------------------------------
 	// Updates off:
@@ -90,14 +88,16 @@
 
 	// "editor.cursorBlinking": "solid",
 	// "editor.cursorStyle": "block",
-	// "editor.cursorSmoothCaretAnimation": "explicit",
+	// "editor.cursorSmoothCaretAnimation": "on",
 	// "editor.smoothScrolling": true,
 
 	// ------------------------------------------------------------------------
 	// Appearance:
 
 	"editor.fontFamily": "Rec Mono DtCustom, Consolas, monospace",
+	// "editor.fontFamily": "Fantasque Sans Mono, Consolas, monospace",
 	"terminal.integrated.fontFamily": "Consolas, monospace",
+	// "terminal.integrated.fontFamily": "Fantasque Sans Mono, Consolas, monospace",
 	"workbench.colorTheme": "Works for Me",
 	"workbench.iconTheme": "fantasticons",
 
@@ -143,9 +143,10 @@
 	"editor.occurrencesHighlight": "off",
 	"editor.occurrencesHighlightDelay": 150,
 	"editor.overviewRulerBorder": false,
+	"editor.pasteAs.enabled": false,
 	"editor.renderLineHighlight": "all",
 	"editor.renderLineHighlightOnlyWhenFocus": true,
-	"editor.renderWhitespace": "none",
+	"editor.renderWhitespace": "trailing",
 	"editor.rulers": [ 80, 120 ],
 	"editor.scrollbar.scrollByPage": true,
 	"editor.selectionHighlight": false,
@@ -212,13 +213,21 @@
 	"git.enableSmartCommit": true,
 	"git.mergeEditor": true,
 	"git.openRepositoryInParentFolders": "never",
-	"git.path": "C:\\dev\\bin\\git-2.51.0\\bin\\git.exe",
-	"git-graph.dialog.addTag.type": "Lightweight",
+	"git.path": "C:\\dev\\bin\\git-2.56.1.2\\bin\\git.exe",
 	"git-graph.dialog.addTag.pushToRemote": true,
+	"git-graph.dialog.addTag.type": "Lightweight",
+	"git-graph.dialog.fetchRemote.prune": true,
+	"git-graph.dialog.fetchRemote.pruneTags": true,
 	"git-graph.dialog.merge.noFastForward": false,
 	"git-graph.enhancedAccessibility": true,
 	"git-graph.referenceLabels.alignment": "Branches (aligned to the graph) & Tags (on the right)",
 	"git-graph.repository.commits.mute.commitsThatAreNotAncestorsOfHead": true,
+	"git-graph.repository.fetchAndPrune": true,
+	"git-graph.repository.fetchAndPruneTags": true,
+	"gitGraphPlus.branchBadgeBarThickness": "thick",
+	"gitGraphPlus.defaults.createTag.push": true,
+	"gitGraphPlus.defaults.fetch.allRemotes": true,
+	"gitGraphPlus.defaults.merge.mode": "no-ff",
 	"gitGraphPlus.graphSortOrder": "date",
 
 	// ------------------------------------------------------------------------
@@ -244,11 +253,9 @@
 	"hexeditor.inspectorType": "sidebar",
 	"hexeditor.showDecodedText": true,
 	"hexeditor.showOpenFileButton": true,
-	"hexeditor.style.byteColorScheme": "gradient",
-	"hexeditor.style.decodedTextColorScheme": "default",
-	"hexeditor.style.nonPrintableAsciiCharacter": "braille",
-	"hexeditor.style.printableAsciiCharacter": "ascii",
-	"hexeditor.style.nonAsciiCharacter": "braille",
+	"hexeditor.byteColors": "gradient",
+	"hexeditor.decodedTextEncoding": "ascii-braille",
+	"hexeditor.decodedTextColors": "dimNonPrintable",
 
 	// HTML
 	"[html]": {
@@ -276,6 +283,7 @@
 		"qualifyMembers",
 	],
 	"java.configuration.updateBuildConfiguration": "automatic",
+	"java.compile.nullAnalysis.mode": "disabled",
 	"java.completion.favoriteStaticMembers": [],
 	"java.inlayHints.parameterNames.enabled": "none",
 	"java.saveActions.cleanup": true,
@@ -290,11 +298,12 @@
 		"editor.formatOnSave": true,
 		"editor.occurrencesHighlight": "singleFile",
 	},
+	"[typescriptreact]": {
+		"editor.occurrencesHighlight": "singleFile",
+	},
 	"eslint.codeActionsOnSave.mode": "all",
 	"eslint.codeActionsOnSave.options": {},
-	"javascript.updateImportsOnFileMove.enabled": "always", // (up to 1.109)
-	"typescript.updateImportsOnFileMove.enabled": "always", // (up to 1.109)
-	"js/ts.updateImportsOnFileMove.enabled": "always", // (1.110 onwards: Unified JavaScript and TypeScript settings)
+	"js/ts.updateImportsOnFileMove.enabled": "always",
 
 	// Markdown:
 	"[markdown]": {
